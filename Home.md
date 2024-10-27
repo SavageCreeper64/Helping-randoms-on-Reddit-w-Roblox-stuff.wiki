@@ -1,1 +1,1 @@
-Welcome to the Helping-randoms-on-Reddit-w-Roblox-stuff wiki!
+Wassup yall. Hope I helped you learn something new as opposed to just copying and pasting code.
